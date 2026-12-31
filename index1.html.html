@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#dff3e7">
+<title>آکادمی خلاق معلم | کارگاه جامع پرامپت‌ساز</title>
+<style>
+:root{--bg:#f4faf6;--panel:#fff;--ink:#203b31;--muted:#64786d;--green:#8fc9a8;--deep:#34785a;--mint:#dff3e7;--line:#d9e9df;--peach:#ffe7d9;--lav:#eee8fb;--shadow:0 12px 34px #315d4512}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#f4faf6,#edf7f1 55%,#fbf7f1);color:var(--ink);font-family:Tahoma,"Vazirmatn","Segoe UI",sans-serif;line-height:1.85}
+header{padding:34px 5vw 28px;background:linear-gradient(120deg,#dff3e7,#eaf5e9 55%,#fcefe5);border-bottom:1px solid var(--line)}
+.wrap{max-width:1240px;margin:auto}.eyebrow{color:var(--deep);font-size:.85rem;font-weight:bold;letter-spacing:.2px}
+h1{font-size:clamp(1.65rem,4vw,2.65rem);margin:5px 0 4px}header p{margin:0;color:#50685b;max-width:850px}
+nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}nav a{color:var(--deep);text-decoration:none;background:#ffffffb8;padding:7px 13px;border-radius:30px;font-size:.9rem}
+main{max-width:1240px;margin:26px auto;padding:0 18px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);gap:20px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow);min-width:0}
+.panel h2{font-size:1.2rem;margin:0 0 15px}.sub{font-size:.9rem;color:var(--muted);margin-top:-10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field.full{grid-column:1/-1}
+label{font-size:.88rem;font-weight:bold;color:#3c5a49}
+input,select,textarea{width:100%;border:1px solid #cfe1d5;background:#fbfefc;border-radius:11px;padding:11px 12px;font:inherit;color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:#69ad85;box-shadow:0 0 0 3px #8fc9a82b}textarea{min-height:94px;resize:vertical}
+.help{font-size:.76rem;color:#78877e}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+button{border:0;border-radius:12px;padding:10px 16px;font:inherit;font-weight:bold;cursor:pointer;transition:.18s}
+button:hover{transform:translateY(-1px);filter:brightness(.98)}
+.primary{background:var(--deep);color:white}.soft{background:var(--mint);color:var(--deep)}.peach{background:var(--peach);color:#80563f}.lav{background:var(--lav);color:#66528e}
+.output{position:sticky;top:12px;align-self:start}.prompt{white-space:pre-wrap;min-height:340px;max-height:68vh;overflow:auto;background:#f8fcf9;border:1px dashed #b9d7c3;border-radius:15px;padding:16px;font-size:.91rem;line-height:2}
+.status{font-size:.82rem;color:var(--deep);min-height:25px;margin-top:7px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:flex;align-items:center;gap:6px;background:#f4faf6;border:1px solid var(--line);padding:6px 10px;border-radius:20px;font-size:.83rem}
+.chip input{width:auto;accent-color:var(--deep)}
+.section{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+footer{text-align:center;color:var(--muted);padding:24px;font-size:.84rem}
+.hidden{display:none!important}
+@media(max-width:900px){main{grid-template-columns:1fr}.output{position:static}.prompt{max-height:none}}@media(max-width:560px){.grid{grid-template-columns:1fr}.panel{padding:16px}header{padding:26px 18px}}
+.teacher{display:inline-block;background:var(--deep);color:#fff;font-weight:bold;font-size:1.15rem;padding:6px 20px;border-radius:30px;margin-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:11px;margin-top:14px}.card{text-align:right;background:#f8fcf9;border:1px solid var(--line);color:var(--ink)}.card small{display:block;color:var(--muted);font-weight:normal}
+button[aria-pressed=true]{background:var(--deep);color:#fff}button:focus-visible,a:focus-visible,.prompt:focus{outline:3px solid #69ad85;outline-offset:2px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="teacher">آموزگار: محیا میرزائی</div>
+<div class="eyebrow">کارگاه هوشمند طراحی محتوای آموزشی</div>
+<h1>آکادمی خلاق معلم</h1>
+<p>از ایده‌ی آموزشی تا پرامپت دقیق و قابل ویرایش؛ برای همه‌ی پایه‌های دبستان، درس‌ها، قالب‌ها و سبک‌های تولید محتوا.</p>
+<nav><a href="#builder">پرامپت‌ساز</a><a href="#bank">بانک پرامپت معلم</a><a href="#guide">راهنمای کیفیت</a><a href="#types">انواع خروجی</a></nav>
+</div></header>
+<main id="builder">
+<section class="panel">
+<h2>۱. مشخصات محتوای آموزشی</h2>
+<p class="sub">فیلدهای ستاره‌دار برای ساخت یک پرامپت دقیق ضروری‌اند؛ سایر گزینه‌ها را متناسب با نیاز کلاس تکمیل کنید.</p>
+<div class="grid">
+<div class="field"><label for="grade">پایه تحصیلی *</label><select id="grade"><option value="اول دبستان">اول دبستان</option><option value="دوم دبستان">دوم دبستان</option><option value="سوم دبستان">سوم دبستان</option><option value="چهارم دبستان">چهارم دبستان</option><option value="پنجم دبستان">پنجم دبستان</option><option value="ششم دبستان" selected>ششم دبستان</option><option value="چندپایه">چندپایه</option></select></div>
+<div class="field"><label for="subject">درس / حوزه *</label><select id="subject"></select></div>
+<div class="field"><label for="topic">موضوع دقیق *</label><input id="topic" placeholder="مثلاً کسرهای مساوی، چرخه آب، نشانه‌ها..." /></div>
+<div class="field"><label for="lesson">نام کتاب / فصل / صفحه</label><input id="lesson" placeholder="نام کتاب، فصل یا شماره صفحه (اختیاری)" /></div>
+<div class="field"><label for="type">نوع خروجی *</label><select id="type"></select></div>
+<div class="field"><label for="audience">مخاطب اصلی</label><select id="audience"><option>دانش‌آموزان همین پایه</option><option>دانش‌آموزان نیازمند حمایت بیشتر</option><option>دانش‌آموزان پیشرو و تیزآموز</option><option>معلم / آموزگار</option><option>والدین و اولیا</option><option>دانش‌آموز و خانواده</option><option>مدیر و کادر مدرسه</option><option>مخاطب عمومی</option></select></div>
+<div class="field"><label for="purpose">هدف یادگیری</label><select id="purpose"><option>فهم عمیق و یادگیری مفهومی</option><option>مرور و تثبیت آموخته‌ها</option><option>ارزشیابی تکوینی و سنجش یادگیری</option><option>آموزش گام‌به‌گام یک مهارت</option><option>برانگیختن کنجکاوی و انگیزه</option><option>یادگیری مشارکتی و گروهی</option><option>تقویت خلاقیت و حل مسئله</option><option>آمادگی برای ارزشیابی پایانی</option></select></div>
+<div class="field"><label for="level">سطح دشواری</label><select id="level"><option>متناسب با سطح معمول پایه</option><option>ساده و حمایتی</option><option>متوسط و متنوع</option><option>چالشی و پیشرفته</option><option>سه‌سطحی: آسان، متوسط، دشوار</option></select></div>
+<div class="field"><label for="tone">لحن و فضای محتوا</label><select id="tone"><option>شاد، صمیمی و کودک‌پسند</option><option>روشن، دقیق و آموزشی</option><option>ماجراجویانه و داستانی</option><option>رسمی و حرفه‌ای برای معلمان</option><option>انگیزشی و تشویق‌کننده</option><option>آرام و ساده برای آموزش حمایتی</option></select></div>
+<div class="field"><label for="style">سبک بصری</label><select id="style"><option>تصویرسازی کتاب کودک؛ خطوط تمیز و رنگ شاد</option><option>سه‌بعدی خمیری (Claymation) با بافت اثر انگشت</option><option>نمدی و پارچه‌ای با دوخت ظریف</option><option>آبرنگ کودکانه و کاغذ بافت‌دار</option><option>کلاژ کاغذی لایه‌لایه و دست‌ساز</option><option>سه‌بعدی کارتونی با نورپردازی استودیویی</option><option>مینیمال آموزشی، تخت و وکتور</option><option>اینفوگرافیک مدرن و داده‌محور</option><option>واقع‌گرایانه و عکاسی آموزشی</option><option>کمیک / مانگا‌ی ملایم و کودک‌پسند</option><option>دست‌ساز، کاغذی و مقوایی</option><option>بدون تصویرسازی؛ تمرکز بر متن و چیدمان</option></select></div>
+<div class="field"><label for="font">فونت و تایپوگرافی</label><select id="font"><option>فارسی خوانا شبیه وزیرمتن یا شبنم؛ تیتر بولد و بدنه ساده</option><option>شبنم؛ تیتر دست‌نویس فانتزی و بدنه خوانا</option><option>وزیرمتن؛ هندسی مدرن با وزن‌های متنوع</option><option>ایران‌یکان؛ رسمی و آموزشی</option><option>صمیم؛ دوستانه و کودک‌پسند</option><option>یکان‌بخ؛ ساده و منظم</option><option>ترکیب تیتر نمایشی و متن ساده و خوانا</option><option>بدون متن داخل تصویر؛ افزودن متن در مرحله ویرایش</option></select></div>
+<div class="field"><label for="palette">پالت رنگی</label><select id="palette"><option>سبز پاستیلی، کرم، سفید و سبز تیره</option><option>رنگین‌کمانی شاد با تعادل و کنتراست کافی</option><option>آبی آسمانی، فیروزه‌ای و سفید</option><option>هلویی، صورتی ملایم و کرم</option><option>یاسی، بنفش روشن و سفید</option><option>طبیعت: سبز، خاکی، آبی و زرد</option><option>گرم: نارنجی، زرد، قرمز ملایم</option><option>سرد: آبی، سبزآبی و بنفش</option><option>تک‌رنگ حرفه‌ای با یک رنگ تأکیدی</option><option>سیاه‌وسفید با کنتراست بالا</option><option>انتخاب خودکار متناسب با موضوع</option></select></div>
+<div class="field"><label for="format">قالب و ابعاد</label><select id="format"><option>A4 عمودی؛ مناسب چاپ</option><option>A4 افقی؛ مناسب فعالیت و جدول</option><option>A3 عمودی؛ پوستر کلاسی</option><option>۱۶:۹؛ نمایشگر و ارائه</option><option>۹:۱۶؛ استوری و محتوای عمودی</option><option>۱:۱؛ پست مربعی</option><option>کتابچه چندصفحه‌ای</option><option>ابعاد اختصاصی؛ در توضیحات مشخص می‌شود</option></select></div>
+<div class="field"><label for="language">زبان و جهت نوشتار</label><select id="language"><option>فارسی معیار، راست‌چین و راست‌به‌چپ</option><option>فارسی همراه با واژه‌های انگلیسی ضروری</option><option>دوزبانه فارسی و انگلیسی</option><option>انگلیسی</option></select></div>
+<div class="field"><label for="detail">میزان جزئیات</label><select id="detail"><option>کامل و جامع</option><option>مختصر و سریع‌الفهم</option><option>گام‌به‌گام و تشریحی</option><option>فشرده و مناسب مرور</option></select></div>
+<div class="field full"><label for="content">محتوا و جزئیات ضروری</label><textarea id="content" placeholder="نکات کتاب، مثال‌ها، واژه‌های کلیدی، فعالیت عملی، پاسخ‌نامه، زمان اجرا، وسایل موردنیاز و..."></textarea></div>
+<div class="field full"><label for="constraints">محدودیت‌ها و موارد ممنوع</label><textarea id="constraints">متن فارسی صحیح، روان و بدون غلط املایی باشد؛ راست‌چین واقعی و نیم‌فاصله درست رعایت شود. از اطلاعات ساختگی، شلوغی، نوشته‌های ریز، کنتراست ضعیف، کلیشه‌های جنسیتی، چهره نامتناسب با سن، لوگوی جعلی و واترمارک خودداری کن. محتوای علمی را متناسب با پایه و ایمن طراحی کن. فضای خالی کافی و سلسله‌مراتب بصری روشن داشته باش.</textarea></div>
+</div>
+<div class="section"><h2>۲. گزینه‌های تکمیلی</h2>
+<div class="grid">
+<div class="field"><label for="students">تعداد / گروه‌بندی</label><select id="students"><option>یک دانش‌آموز</option><option>کلاس ۱۵ تا ۲۰ نفره</option><option>کلاس ۲۰ تا ۳۰ نفره</option><option selected>کلاس ۳۰ تا ۴۰ نفره</option><option>گروه‌های ۳ تا ۵ نفره</option><option>قابل استفاده برای هر اندازه کلاس</option></select></div>
+<div class="field"><label for="time">زمان پیشنهادی</label><select id="time"><option>۵ تا ۱۰ دقیقه</option><option>۱۵ تا ۲۰ دقیقه</option><option>۳۰ دقیقه</option><option selected>۴۵ دقیقه</option><option>یک جلسه کامل</option><option>چند جلسه</option><option>بدون محدودیت زمانی</option></select></div>
+<div class="field"><label for="access">دسترس‌پذیری</label><select id="access"><option>خوانایی بالا و دستورهای کوتاه</option><option>مناسب دانش‌آموزان با تفاوت‌های یادگیری</option><option>متن ساده، نماد تصویری و فضای پاسخ بیشتر</option><option>نسخه قابل چاپ و کم‌مصرف در جوهر</option><option>بدون نیاز به امکانات دیجیتال</option></select></div>
+<div class="field"><label for="answer">پاسخ‌نامه / راهنمای معلم</label><select id="answer"><option>همراه با پاسخ‌نامه کامل</option><option>بدون پاسخ‌نامه</option><option>پاسخ‌نامه جداگانه برای معلم</option><option>راهنمای اجرا و معیار ارزشیابی</option></select></div>
+</div>
+<div class="field full" style="margin-top:13px"><label>اجزای موردنیاز در خروجی (در صورت ارتباط)</label>
+<div class="chips" id="extras">
+<label class="chip"><input type="checkbox" value="اهداف رفتاری و شایستگی‌ها" checked>اهداف رفتاری</label>
+<label class="chip"><input type="checkbox" value="فعالیت آغازین و ایجاد انگیزه" checked>ایجاد انگیزه</label>
+<label class="chip"><input type="checkbox" value="آموزش مرحله‌به‌مرحله" checked>آموزش گام‌به‌گام</label>
+<label class="chip"><input type="checkbox" value="مثال‌های ملموس روزمره" checked>مثال روزمره</label>
+<label class="chip"><input type="checkbox" value="تمرین و پرسش متنوع" checked>تمرین و پرسش</label>
+<label class="chip"><input type="checkbox" value="فعالیت خلاقانه یا بازی" checked>بازی و خلاقیت</label>
+<label class="chip"><input type="checkbox" value="ارزشیابی و خودسنجی">خودسنجی</label>
+<label class="chip"><input type="checkbox" value="تکلیف خانه">تکلیف خانه</label>
+<label class="chip"><input type="checkbox" value="راهنمای اجرای معلم">راهنمای معلم</label>
+<label class="chip"><input type="checkbox" value="منابع و وسایل موردنیاز">وسایل و منابع</label>
+</div></div></div>
+<div class="actions"><button class="primary" id="generate">ساخت پرامپت حرفه‌ای</button><button class="soft" id="sample">بارگذاری نمونه</button><button class="peach" id="reset">بازنشانی</button></div>
+</section>
+<aside class="panel output"><h2>۳. پرامپت آماده و قابل ویرایش</h2><p class="sub">پس از ساخت، متن را بازبینی کنید و سپس کپی یا ذخیره نمایید.</p>
+<div id="prompt" class="prompt" contenteditable="plaintext-only" spellcheck="false" aria-label="متن پرامپت">برای ساخت پرامپت، پایه، درس و موضوع را مشخص کنید و روی «ساخت پرامپت حرفه‌ای» بزنید.</div>
+<div class="actions"><button class="primary" id="copy">کپی پرامپت</button><button class="soft" id="download">ذخیره فایل متنی</button></div><div class="status" id="status" role="status"></div>
+<div class="section"><h2>بهتر کردن جواب هوش مصنوعی</h2><p class="sub">بعد از گرفتن جواب، یکی را بزنید تا کپی شود و همان‌جا بفرستید.</p><div class="actions" id="follow"></div></div>
+<div class="section"><h2>پیشنهاد حرفه‌ای</h2><p class="sub">برای خروجی تصویری با متن فارسی حساس، ابتدا تصویر را بدون نوشته بسازید و متن نهایی را پس از بازبینی در نرم‌افزار صفحه‌آرایی اضافه کنید. برای محتوای آموزشی، صحت علمی و تناسب سطح را پیش از انتشار بررسی کنید.</p></div>
+</aside>
+<section class="panel" id="bank" style="grid-column:1/-1"><h2>بانک پرامپت‌های حرفه‌ای معلم</h2>
+<p class="sub">پایه، درس و موضوع را از فرم بالا برمی‌دارد. روی هر کارت بزنید، جاهای داخل [ ] را کامل کنید و کپی کنید. نام واقعی و اطلاعات خصوصی دانش‌آموزان را وارد نکنید.</p>
+<input id="search" type="search" placeholder="جست‌وجو: ارزشیابی، اولیا، املا..." aria-label="جست‌وجوی پرامپت">
+<div class="actions" id="cats"></div><div class="cards" id="cards"></div></section>
+<section class="panel full" id="types" style="grid-column:1/-1"><h2>کتابخانه انواع خروجی</h2><div class="chips" id="typeList"></div></section>
+<section class="panel full" id="guide" style="grid-column:1/-1"><h2>چک‌لیست کنترل کیفیت</h2><div class="grid">
+<div><b>دقت آموزشی</b><p class="sub">هم‌راستایی با هدف درس و سطح پایه؛ تفکیک دانسته‌ها از فرض‌ها؛ مثال صحیح؛ پرهیز از ساده‌سازی گمراه‌کننده.</p></div>
+<div><b>طراحی و خوانایی</b><p class="sub">سلسله‌مراتب تیترها، فضای سفید، کنتراست کافی، اندازه مناسب نوشته و ترکیب‌بندی متعادل.</p></div>
+<div><b>فارسی‌نویسی</b><p class="sub">املای درست، نیم‌فاصله، نشانه‌گذاری، راست‌چین واقعی و پرهیز از حروف جدا یا متن ناخوانا.</p></div>
+<div><b>ایمنی و فراگیری</b><p class="sub">تصویر محترمانه و فراگیر، فعالیت ایمن، دستور روشن و جایگزین مناسب برای نیازهای متنوع یادگیری.</p></div>
+</div></section>
+</main>
+<footer>آکادمی خلاق معلم · کارگاه جامع طراحی پرامپت آموزشی · نسخه قابل ویرایش و قابل استفاده آفلاین</footer>
+<script>
+const subjects={
+"اول دبستان":["فارسی (بخوانیم)","نگارش فارسی","ریاضی","علوم تجربی","آموزش قرآن","هنر","مهارت‌های زندگی و فعالیت تلفیقی"],
+"دوم دبستان":["فارسی","نگارش فارسی","ریاضی","علوم تجربی","قرآن","هدیه‌های آسمان","هنر","فعالیت تلفیقی"],
+"سوم دبستان":["فارسی","نگارش فارسی","ریاضی","علوم تجربی","قرآن","هدیه‌های آسمان","مطالعات اجتماعی","هنر","فعالیت تلفیقی"],
+"چهارم دبستان":["فارسی","نگارش فارسی","ریاضی","علوم تجربی","قرآن","هدیه‌های آسمان","مطالعات اجتماعی","هنر","فعالیت تلفیقی"],
+"پنجم دبستان":["فارسی","نگارش فارسی","ریاضی","علوم تجربی","قرآن","هدیه‌های آسمان","مطالعات اجتماعی","هنر","فعالیت تلفیقی"],
+"ششم دبستان":["فارسی","نگارش فارسی","ریاضی","علوم تجربی","قرآن","هدیه‌های آسمان","مطالعات اجتماعی","تفکر و پژوهش","کار و فناوری","هنر","فعالیت تلفیقی"],
+"چندپایه":["فارسی","نگارش فارسی","ریاضی","علوم تجربی","قرآن","هدیه‌های آسمان","مطالعات اجتماعی","هنر","تفکر و پژوهش","کار و فناوری","فعالیت تلفیقی"]
+};
+const types=["پوستر آموزشی","کاربرگ سیاه‌وسفید قابل چاپ","کاربرگ رنگی","کاربرگ تعاملی / دیجیتال","کمیک آموزشی","دعوت‌نامه اولیا و مربیان","معرفی معلم","پوستر مراحل ساخت کاردستی","استوری‌بورد سکانس‌های فیلم","استوری‌بوک آموزشی","اینفوگرافیک","نقشه ذهنی / نقشه مفهومی","طرح درس ملی / روزانه","فلش‌کارت","بازی آموزشی","موسیقی آموزشی اصیل","درسنامه جامع","اسلاید و ارائه کلاسی","آزمون و ارزشیابی","برگه فعالیت گروهی","چک‌لیست مشاهده و ارزشیابی","گزارش تصویری فعالیت کلاسی","برنامه هفتگی و جدول تکلیف","برگه تکلیف خانه","آزمایش یا فعالیت عملی ایمن","نمایش‌نامه و بازی نقش","برچسب، نشان و کارت تشویقی","تقویم و مناسبت‌نامه کلاس","کتابچه راهنمای والدین","سناریوی پادکست آموزشی","سناریوی ویدئوی آموزشی","پوستر قوانین و مدیریت کلاس","گواهی‌نامه و تقدیرنامه","بروشور آموزشی","کارت دعوت جشن و نمایشگاه"];
+const $=id=>document.getElementById(id);
+function fillSubjects(){let g=$("grade").value,s=$("subject");s.innerHTML="";subjects[g].forEach(x=>{let o=document.createElement("option");o.textContent=x;s.appendChild(o)})}
+function fillTypes(){let s=$("type");types.forEach(x=>{let o=document.createElement("option");o.textContent=x;s.appendChild(o)});$("typeList").innerHTML=types.map(t=>`<span class="chip">${t}</span>`).join("")}
+$("grade").addEventListener("change",fillSubjects);fillSubjects();fillTypes();
+function val(id){return $(id).value.trim()}
+function generate(){
+if(!val("topic")){$("topic").focus();$("status").textContent="لطفاً موضوع دقیق را وارد کنید.";return}
+const extras=[...$("extras").querySelectorAll("input:checked")].map(x=>x.value);
+const p=`نقش و تخصص:
+در نقش یک طراح ارشد برنامه‌ریزی درسی دوره ابتدایی، آموزگار خلاق، متخصص طراحی آموزشی، ویراستار فارسی و طراح بصری حرفه‌ای عمل کن. خروجی را دقیق، کاربردی، قابل اجرا و متناسب با سن یادگیرنده تولید کن.
+
+مشخصات پروژه:
+• پایه: ${val("grade")}
+• درس / حوزه: ${val("subject")}
+• موضوع دقیق: ${val("topic")}
+• کتاب، فصل یا صفحه مرجع: ${val("lesson")||"در صورت ارائه از سوی کاربر؛ در غیر این صورت ادعای انطباق با صفحه مشخص نکن"}
+• نوع خروجی: ${val("type")}
+• مخاطب: ${val("audience")}
+• هدف یادگیری: ${val("purpose")}
+• سطح دشواری: ${val("level")}
+• لحن: ${val("tone")}
+• میزان جزئیات: ${val("detail")}
+• زمان / اندازه گروه: ${val("time")}؛ ${val("students")}
+
+راهنمای طراحی و ارائه:
+• سبک بصری: ${val("style")}
+• فونت و تایپوگرافی: ${val("font")}
+• پالت رنگی: ${val("palette")}
+• قالب و ابعاد: ${val("format")}
+• زبان: ${val("language")}
+• دسترس‌پذیری: ${val("access")}
+• پاسخ‌نامه: ${val("answer")}
+
+محتوا و جزئیات اختصاصی:
+${val("content")||"محتوای معتبر و متناسب با موضوع و پایه را طراحی کن؛ اگر منبع مشخصی در اختیار نیست، موارد نیازمند راستی‌آزمایی را مشخص کن."}
+
+اجزای موردنیاز:
+${extras.length?extras.map(x=>"• "+x).join("\n"):"بر اساس نوع خروجی، فقط اجزای ضروری را انتخاب کن."}
+
+الزامات محتوایی:
+1. ابتدا هدف آموزشی و پیام مرکزی را روشن کن و همه اجزا را در خدمت آن قرار بده.
+2. از واژگان، مثال‌ها و موقعیت‌های آشنا برای گروه سنی استفاده کن؛ مفهوم را دقیق و بدون خطای علمی توضیح بده.
+3. ترتیب ارائه از ساده به پیچیده و از عینی به انتزاعی باشد؛ دستورها کوتاه، روشن و شماره‌گذاری‌شده باشند.
+4. برای تمرین‌ها تنوع شناختی ایجاد کن: یادآوری، درک، کاربرد، تحلیل و خلاقیت؛ از ابهام و پاسخ چندگانه ناخواسته دوری کن.
+5. ${typeRule(val("type"))}
+6. برای کلاس پرجمعیت، اجرای کم‌هزینه و گروهی و یک مسیر جایگزین بدون امکانات دیجیتال پیشنهاد بده.
+
+محدودیت‌ها:
+${val("constraints")}
+
+کنترل کیفیت نهایی:
+پیش از تحویل، خروجی را از نظر صحت علمی، تناسب پایه، کامل بودن دستورها، خوانایی، انسجام بصری، دسترس‌پذیری و غلط‌های زبانی بازبینی کن. چیزی را که از منبع معتبر تأیید نشده به‌عنوان واقعیت قطعی ارائه نکن. اگر داده‌ای کم است، فرض‌های خود را شفاف بنویس و سؤال ضروری را مطرح کن. از بازتولید متن طولانی آثار دارای حق نشر خودداری کن.
+
+قالب پاسخ:
+خروجی نهایی را دقیقاً در قالب «${val("type")}» آماده کن. ابتدا ساختار و محتوای کامل را ارائه بده؛ سپس اگر تولید تصویر یا ویدئو مدنظر است، یک توصیف تصویری نهایی و منسجم و قابل استفاده در ابزار تولید رسانه اضافه کن. متن فارسی را در صورت احتمال خطای رندر تصویر، جدا از تصویر و آماده صفحه‌آرایی تحویل بده.`;
+$("prompt").textContent=p;$("status").textContent="پرامپت ساخته شد؛ می‌توانید آن را ویرایش یا کپی کنید.";
+}
+$("generate").onclick=generate;
+$("copy").onclick=async()=>{let t=$("prompt").innerText;if(t.startsWith("برای ساخت")){$("status").textContent="ابتدا پرامپت را بسازید.";return}try{await navigator.clipboard.writeText(t);$("status").textContent="پرامپت کپی شد."}catch(e){let a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove();$("status").textContent="متن برای کپی انتخاب شد."}};
+$("download").onclick=()=>{let t=$("prompt").innerText;if(t.startsWith("برای ساخت"))return;let b=new Blob([t],{type:"text/plain;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="prompt-آکادمی-خلاق-معلم.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);$("status").textContent="فایل متنی آماده شد."};
+$("sample").onclick=()=>{$("grade").value="ششم دبستان";fillSubjects();$("subject").value="علوم تجربی";$("topic").value="چرخه آب در طبیعت";$("lesson").value="علوم تجربی، مبحث آب در طبیعت";$("type").value="اینفوگرافیک";$("audience").value="دانش‌آموزان همین پایه";$("purpose").value="فهم عمیق و یادگیری مفهومی";$("style").value="سه‌بعدی خمیری (Claymation) با بافت اثر انگشت";$("content").value="تبخیر، میعان، بارش و جمع‌آوری آب را با مثال‌های روزمره توضیح بده. پیکان‌های چرخه واضح باشند و یک پرسش کوتاه پایانی اضافه شود.";generate()};
+$("reset").onclick=()=>{if(!confirm("همه انتخاب‌ها به حالت اولیه برگردند؟"))return;location.reload()};
+
+function typeRule(t){const R=[[/کاربرگ|تکلیف|فعالیت گروهی/,"فضای کافی برای نوشتن، نام و تاریخ، دستور کوتاه و پاسخ‌نامه جدا (در صورت درخواست) در نظر بگیر."],[/نقشه/,"رابطه‌ها را با واژه‌های ربط معنادار نشان بده، نه فهرست ساده شاخه‌ها."],[/استوری|کمیک|نمایش|ویدئو|پادکست/,"صحنه‌ها را شماره‌گذاری کن، ظاهر شخصیت‌ها ثابت بماند و گفت‌وگو، کنش و توضیح صحنه جدا باشد."],[/طرح درس/,"هدف‌های قابل مشاهده، پیش‌نیاز، روش تدریس، زمان‌بندی مراحل، ابزار، ارزشیابی و تکلیف را بنویس."],[/آزمون|چک‌لیست/,"جدول هدف–سؤال، ملاک‌های توصیفی (خیلی خوب تا نیازمند تلاش) و کلید پاسخ بده."]];const f=R.find(x=>x[0].test(t));return f?f[1]:"برای خروجی چاپی حاشیه امن، کنتراست کافی و نسخه کم‌مصرف جوهر را رعایت کن."}
+const bank=[
+["تدریس","طرح درس فعال","کاوشگری و مشارکت","طرح درسی ۴۵ دقیقه‌ای به روش کاوشگری بنویس: هدف‌های رفتاری، سنجش ورودی، موقعیت شگفت‌انگیز، فعالیت گروهی با نقش هر عضو، جمع‌بندی، بلیت خروج و تکلیف. برای هر مرحله زمان، کار معلم، کار دانش‌آموز و خطای محتمل را در جدول بیاور."],
+["تدریس","رفع بدفهمی‌ها","کشف و اصلاح","۵ بدفهمی رایج این موضوع را بگو؛ برای هرکدام علت احتمالی، یک پرسش تشخیصی، یک فعالیت عینی برای اصلاح و پرسشی برای اطمینان از رفع آن بده."],
+["تدریس","توضیح به سه روش","داستان، تصویر، دست‌ورزی","این مفهوم را سه بار توضیح بده: با داستان کوتاه، با طرح تصویری روی تخته و با فعالیت دست‌ورزی از وسایل ارزان."],
+["تدریس","آزمایش و پروژه","ایمن و کم‌هزینه","یک آزمایش یا پروژه ایمن طراحی کن: پرسش، پیش‌بینی، وسایل، مراحل، نکات ایمنی، جدول ثبت مشاهده، نتیجه‌گیری و جایگزین در صورت نبود وسایل."],
+["ارزشیابی","آزمون استاندارد","جدول هدف و سؤال","ابتدا جدول هدف–سطح شناختی بساز؛ سپس ۱۲ سؤال متنوع (چندگزینه‌ای، کوتاه‌پاسخ، عملکردی) با کلید، ملاک نمره‌دهی توصیفی و تحلیل گزینه‌های غلط بنویس."],
+["ارزشیابی","بازخورد توصیفی","برای کارنامه","برای عملکرد [توصیف مشاهده‌شده] در چهار سطح خیلی خوب، خوب، قابل قبول و نیازمند تلاش، بازخوردی بنویس که یک نقطه قوت، یک گام بعدی و راه تمرین در خانه داشته باشد؛ بدون برچسب‌زدن و مقایسه."],
+["ارزشیابی","تحلیل نتایج کلاس","برنامه جبرانی","نتایج بدون نام کلاس این است: [تعداد پاسخ درست هر سؤال]. ضعف‌های اصلی و علت‌های احتمالی را تحلیل کن و برنامه جبرانی دو هفته‌ای سه‌گروهی بده."],
+["دانش‌آموز","تدریس چندسطحی","حمایتی تا پیشرو","یک فعالیت واحد در سه سطح حمایتی، معمول و چالشی طراحی کن که همه هدف مشترک داشته باشند و گروه‌ها برچسب ضعیف و قوی نخورند."],
+["دانش‌آموز","حمایت یادگیری","دقت، خواندن، نوشتن","دانش‌آموزی در [رفتار یا مشکل مشاهده‌شده] دشواری دارد. بدون تشخیص‌گذاری، راهکارهای کلاسی، سازگاری تکلیف، روش ثبت پیشرفت و زمان ارجاع به مشاور را بگو."],
+["دانش‌آموز","املا و روان‌خوانی","بر اساس خطاها","خطاهای پرتکرار: [فهرست واژه‌ها]. آن‌ها را دسته‌بندی کن و متن املای کوتاه، بازی واژه و تمرین پنج‌دقیقه‌ای برای هر دسته بساز."],
+["کلاس","مدیریت کلاس","راهکار مثبت","مسئله کلاس: [شرح موقعیت]. علت‌های محتمل، واکنش لحظه‌ای، جمله‌های پیشنهادی معلم، قرارداد کلاسی و برنامه دو هفته‌ای با تقویت مثبت بده؛ تنبیه تحقیرآمیز پیشنهاد نکن."],
+["کلاس","زنگ پرانرژی","بازی ۵ دقیقه‌ای","۵ بازی کوتاه بدون وسیله و مناسب فضای کلاس برای مرور موضوع و بازگرداندن تمرکز طراحی کن."],
+["اولیا","پیام به اولیا","محترمانه و کوتاه","پیامی کوتاه و محترمانه درباره [موضوع] بنویس: اول نکته مثبت، بعد واقعیت مشاهده‌شده، درخواست مشخص و دعوت به همکاری. دو نسخه رسمی و صمیمی بده."],
+["اولیا","جلسه اولیا","دستور جلسه","دستور جلسه ۶۰ دقیقه‌ای درباره [هدف] با زمان‌بندی، پرسش‌های گفت‌وگو، پاسخ به دغدغه‌های احتمالی و فرم نظرسنجی آماده کن."],
+["حرفه‌ای","اقدام‌پژوهی","از مسئله تا گزارش","مسئله من: [مسئله]. طرح اقدام‌پژوهی با توصیف وضع موجود، شواهد اولیه، راه‌حل‌ها، اجرا، شواهد پایانی و ساختار گزارش بده؛ هیچ داده‌ای نساز."],
+["حرفه‌ای","تجربه‌نگاری","روایت واقعی کلاس","کمک کن تجربه [عنوان] را روایت کنم. اول یکی‌یکی درباره موقعیت، اقدام‌ها، واکنش دانش‌آموزان، شواهد و آموخته‌ها بپرس؛ سپس فقط با پاسخ‌های من روایت بنویس و چیزی از خودت اضافه نکن."],
+["حرفه‌ای","بازاندیشی تدریس","مربی آموزشی","مثل یک مربی آموزشی درباره درسی که دادم یکی‌یکی سؤال بپرس و در پایان نقاط قوت و دو تغییر کوچک برای جلسه بعد پیشنهاد بده."],
+["اداری","نامه اداری","خطاب به مدیر","نامه‌ای رسمی و کوتاه خطاب به [گیرنده] درباره [درخواست] با موضوع، متن، دلیل و پیوست‌ها بنویس."],
+["اداری","برنامه سالانه کلاس","بودجه‌بندی","برنامه ماه‌به‌ماه مهر تا اردیبهشت با هدف، فعالیت، ارزشیابی و مناسبت‌ها بساز. بودجه‌بندی رسمی من: [متن]؛ اگر ندادم، ابتدا آن را بخواه."]];
+let cat="همه";
+function fill(b){$("prompt").textContent=`نقش: تو مشاور آموزشی و آموزگار باتجربه دوره ابتدایی ایران هستی.
+زمینه: پایه ${val("grade")}، درس ${val("subject")}، موضوع ${val("topic")||"[موضوع]"}، ${val("students")}.
+
+وظیفه (${b[1]}):
+${b[3]}
+
+قواعد:
+• اگر اطلاعات ضروری کم است، پیش از پاسخ حداکثر سه سؤال بپرس.
+• فارسی روان، راست‌چین، با تیتر و جدول در جای مناسب.
+• آمار، صفحه کتاب، بخشنامه یا منبع نساز؛ موارد نیازمند بررسی را مشخص کن.
+• پیش از تحویل، صحت علمی، تناسب سن و قابل‌اجرا بودن را بازبینی کن.`;$("status").textContent="پرامپت «"+b[1]+"» آماده شد.";document.querySelector(".output").scrollIntoView({behavior:"smooth"})}
+function draw(){const q=val("search");$("cards").innerHTML="";bank.filter(b=>(cat=="همه"||b[0]==cat)&&b.join(" ").includes(q)).forEach(b=>{const e=document.createElement("button");e.className="card";e.innerHTML=b[1]+"<small>"+b[0]+" | "+b[2]+"</small>";e.onclick=()=>fill(b);$("cards").appendChild(e)});if(!$("cards").children.length)$("cards").textContent="موردی پیدا نشد؛ واژه دیگری بنویسید."}
+["همه",...new Set(bank.map(b=>b[0]))].forEach(c=>{const e=document.createElement("button");e.className="soft";e.textContent=c;e.setAttribute("aria-pressed",c==cat);e.onclick=()=>{cat=c;[...$("cats").children].forEach(x=>x.setAttribute("aria-pressed",x==e));draw()};$("cats").appendChild(e)});
+$("search").oninput=draw;draw();
+[["ساده‌تر","همین محتوا را ساده‌تر و با مثال ملموس‌تر برای دانش‌آموز بازنویسی کن."],["سه‌سطحی","این خروجی را در سه سطح حمایتی، معمول و چالشی بازنویسی کن."],["خطایابی","مثل یک داور سخت‌گیر، خطاهای علمی، نگارشی و اجرایی خروجی قبل را فهرست و اصلاح کن."],["آماده چاپ","خروجی را برای یک برگ A4 سیاه‌وسفید مرتب و فشرده کن."],["جذاب‌تر","یک داستان یا بازی کوتاه به آن اضافه کن بدون آنکه هدف درس تغییر کند."]].forEach(([n,t])=>{const e=document.createElement("button");e.className="lav";e.textContent=n;e.onclick=async()=>{try{await navigator.clipboard.writeText(t);$("status").textContent="دستور «"+n+"» کپی شد."}catch(x){prompt("این متن را کپی کنید:",t)}};$("follow").appendChild(e)});
+</script>
+</body></html>
